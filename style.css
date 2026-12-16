@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start;
+  padding: 37px 16px; background: #f4f7fd; color: #222; font-family: Poppins, sans-serif; }
+.card { width: 100%; max-width: 400px; padding: 30px; background: #fff; border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+h1 { font-size: 28px; line-height: 40px; color: #2962ff; }
+.subtitle { font-size: 14px; font-weight: 600; color: #555; margin-bottom: 20px; }
+label { display: block; font-size: 13px; font-weight: 500; color: #444; margin-bottom: 8px; }
+select, input { width: 100%; height: 48px; padding: 0 12px; margin-bottom: 12px; font: 14px Poppins, sans-serif;
+  color: #222; background: #fff; border: 1px solid #e2e5ea; border-radius: 8px; }
+button { width: 100%; height: 48px; margin-top: 2px; border: 0; border-radius: 8px; background: #2962ff;
+  color: #fff; font: 600 16px Poppins, sans-serif; cursor: pointer; }
+button:hover { background: #1e4fd8; }
+.card > p:not(.subtitle) { font-size: 15px; margin-top: 8px; }
+.card > p.converted { margin-top: 56px; }
+b { color: #2962ff; font-size: 16px; }

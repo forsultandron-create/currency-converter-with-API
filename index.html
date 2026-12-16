@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Currency Converter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Currency Converter</h1>
+    <p class="subtitle">Enter amount and select currencies</p>
+    <form id="form">
+      <label for="from">From:</label>
+      <select id="from"></select>
+      <label for="to">To:</label>
+      <select id="to"></select>
+      <label for="amount">Amount:</label>
+      <input id="amount" type="number" min="0" step="any" value="1" required>
+      <button type="submit">Convert</button>
+    </form>
+    <p class="converted">Converted: <b id="result">-</b></p>
+    <p>Rate: <b id="rate">1 USD = 1.000000 USD</b></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
